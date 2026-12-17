@@ -2,11 +2,16 @@
 
 # Genetics and medicine, with the evidence visible
 
-GeneMachine is a free educational browser app and Agent Skill for patients, caregivers, and students. It explains established gene-medicine evidence, builds appointment questions, and inspects a compatible consumer DNA export locally in your browser. **[Open GeneMachine](https://dbaney.com/genemachine/)** · [Read the evaluation](https://dbaney.com/genemachine/docs/product-evaluation.html)
+Patients and caregivers face dense pharmacogenomics guidelines and risky cloud DNA uploads when preparing medication questions for a care team. GeneMachine is a free educational browser app and Agent Skill that surfaces primary CPIC and FDA evidence, builds printable appointment worksheets, and runs an optional consumer DNA check locally in your browser with zero uploads.
+
+| | |
+| --- | --- |
+| **Live app** | **[dbaney.com/genemachine](https://dbaney.com/genemachine/)** · [Product evaluation](https://dbaney.com/genemachine/docs/product-evaluation.html) |
+| **Architecture** | Zero-dependency static web app + Cloudflare Workers; isolated Web Worker (`web/analysis-worker.js`) for DNA parsing and SHA-256 hashing; strict CSP (`default-src 'none'`), no analytics, no storage |
+| **Scope & checks** | 9 CPIC Level A gene-medicine pairs, gated SLCO1B1 `rs4149056` observation, **49 unit tests** (`npm test`), plus Chromium and Playwright WebKit end-to-end suites |
+| **Quick start** | `git clone https://github.com/baney75/GeneMachine.git && cd GeneMachine && npm start` (serves at `http://127.0.0.1:4173/`) |
 
 ![GeneMachine medicine library and appointment questions](assets/app.jpg)
-
-Built with JavaScript and Cloudflare Workers.
 
 You can use the medicine library without a DNA file, account, subscription, or paid kit. Optional DNA checking runs in a local Web Worker. Genetic data is never sent to an AI service by the browser app.
 
