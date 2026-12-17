@@ -2,7 +2,7 @@
 
 # Genetics and medicine, with the evidence visible
 
-GeneMachine is a free educational browser app and an Agent Skill for genomic research. The app helps you understand established gene–medicine evidence, prepare questions for a care team, and inspect a compatible consumer DNA export on your own device.
+GeneMachine is a free educational browser app and Agent Skill for patients, caregivers, and students. It explains established gene-medicine evidence, builds appointment questions, and inspects a compatible consumer DNA export locally in your browser. **[Open GeneMachine](https://dbaney.com/genemachine/)** · [Read the evaluation](https://dbaney.com/genemachine/docs/product-evaluation.html)
 
 ![GeneMachine medicine library and appointment questions](assets/app.jpg)
 
@@ -12,7 +12,7 @@ You can use the medicine library without a DNA file, account, subscription, or p
 
 ## Start here
 
-**[Open GeneMachine](https://genemachine.magnus-b37.workers.dev/)** to use the educational app in your browser. No installation is required. For the source-backed product evaluation, [read the published evaluation](https://genemachine.magnus-b37.workers.dev/docs/product-evaluation.html).
+**[Open GeneMachine](https://dbaney.com/genemachine/)** to use the educational app in your browser. No installation is required. For the source-backed product evaluation, [read the published evaluation](https://dbaney.com/genemachine/docs/product-evaluation.html).
 
 To run your own local copy:
 

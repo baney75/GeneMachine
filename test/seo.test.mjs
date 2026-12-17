@@ -4,7 +4,7 @@ import { readFile, stat } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
 
-const ORIGIN = 'https://genemachine.magnus-b37.workers.dev';
+const ORIGIN = 'https://dbaney.com/genemachine';
 const root = new URL('../', import.meta.url);
 const read = path => readFile(new URL(path, root), 'utf8');
 
@@ -45,5 +45,7 @@ test('the build publishes robots.txt, a clean-URL sitemap and the social image',
     assert.doesNotMatch(url, /\.html$/, `${url} redirects under auto-trailing-slash`);
   }
   const image = new URL(metaContent(metaTags(await read('web/index.html')), 'og:image'));
-  assert.ok((await stat(new URL(`dist${image.pathname}`, root))).size > 0, `dist${image.pathname} exists`);
+  const basePath = new URL(ORIGIN).pathname.replace(/\/$/, '');
+  const distPath = image.pathname.startsWith(basePath) ? image.pathname.slice(basePath.length) : image.pathname;
+  assert.ok((await stat(new URL(`dist${distPath}`, root))).size > 0, `dist${distPath} exists`);
 });
